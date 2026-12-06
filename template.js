@@ -4,8 +4,8 @@ function renderTemplate(data){with(data){return `<div class="wrap">
     <div class="homegrid">${(items).map((item,index)=>`<div class="tile" data-type="${esc(item.type)}" data-tap="open"><div class="emoji">${esc(item.icon)}</div><div class="tiletitle">${esc(item.name)}</div><div class="muted small">${esc(item.desc)}</div></div>`).join('')}</div>
     <div class="panel row maplink" data-tap="maps"><span class="emoji">🗺️</span><div class="grow"><div class="gold">奇闻之境探索地图</div><div class="muted small">暗湾镇 · 绿蓟林 · 更多地图</div></div><span>›</span></div>
     <button data-tap="about">关于作者 / DC 社群</button>
-    <div class="footer">小红书 @魔兽世界宇宙司司<div></div>PWA 1.2.0 · 原插件 0.2.1</div>
-  `:screen==='about'?`<button data-tap="home">‹ 返回首页</button><div class="panel about"><div class="title">奇闻之境解谜和地图</div><div class="section">原创作者</div><div class="brand"><img src="avatar.png" alt="宇宙司司头像"><div><div class="brandname">热爱魔兽的 · 宇宙司司</div><div class="brandhandle">小红书号：Cosmos_mythic</div></div></div><div>小红书 @魔兽世界宇宙司司</div><div class="section">DC 社群 · 澳服魔兽世界</div><div class="muted">https://discord.gg/qMWvWEDHVM</div><button data-tap="copy">复制社群链接</button><div class="section">版本信息</div><div class="muted">手机独立版 1.1.0，移植自插件 0.2.1。非暴雪官方工具。谜题在手机本地计算，不读取游戏数据。</div></div>`:true?`
+    <div class="footer">小红书 @魔兽世界宇宙司司<div></div>PWA 1.2.1 · 原插件 0.2.1</div>
+  `:screen==='about'?`<button data-tap="home">‹ 返回首页</button><div class="panel about"><div class="title">奇闻之境解谜和地图</div><div class="section">原创作者</div><div class="brand"><img src="avatar.png" alt="宇宙司司头像"><div><div class="brandname">热爱魔兽的 · 宇宙司司</div><div class="brandhandle">小红书号：Cosmos_mythic</div></div></div><div>小红书 @魔兽世界宇宙司司</div><div class="section">DC 社群 · 澳服魔兽世界</div><div class="muted">https://discord.gg/qMWvWEDHVM</div><button data-tap="copy">复制社群链接</button><div class="section">版本信息</div><div class="muted">手机独立版 1.2.1，移植自插件 0.2.1。非暴雪官方工具。谜题在手机本地计算，不读取游戏数据。</div></div>`:true?`
     <div class="row heading"><button data-tap="home">‹ 首页</button><div class="title">${esc(name)}</div></div>
     <div class="muted help">${esc(info)}</div>
     <div class="panel controls">
